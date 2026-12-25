@@ -32,6 +32,15 @@ jobs:
       - name: Sinkronkan web & plugin
         run: npx cap sync android
 
+      - name: DIAGNOSA - file plugin yang dibaca Gradle
+        run: |
+          echo "=== Isi node_modules/capacitor-native-tts ==="
+          ls -la node_modules/capacitor-native-tts || true
+          echo "=== build.gradle di node_modules ==="
+          cat node_modules/capacitor-native-tts/android/build.gradle || true
+          echo "=== settings.gradle yang dibuat Capacitor ==="
+          cat android/capacitor.settings.gradle || true
+
       - name: Build APK debug
         working-directory: android
         run: |
