@@ -11,7 +11,7 @@ jobs:
       - name: Pindahkan semua file ke root
         run: |
           shopt -s dotglob
-          mv bacapdf-app-v3/* .
+          cp -rf bacapdf-app-v3/* .
           rm -rf bacapdf-app-v3
       - name: Simpan perubahan
         run: |
