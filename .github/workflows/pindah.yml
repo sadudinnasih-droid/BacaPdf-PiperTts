@@ -1,0 +1,22 @@
+name: Pindahkan ke Folder Utama
+on:
+  workflow_dispatch:
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pindahkan semua file ke root
+        run: |
+          shopt -s dotglob
+          mv bacapdf-app-v3/* .
+          rm -rf bacapdf-app-v3
+      - name: Simpan perubahan
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add -A
+          git commit -m "Pindahkan semua file dari bacapdf-app-v3 ke folder utama"
+          git push
