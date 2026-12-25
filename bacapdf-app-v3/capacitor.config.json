@@ -1,0 +1,8 @@
+{
+  "appId": "id.bacapdf.app",
+  "appName": "BacaPDF",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

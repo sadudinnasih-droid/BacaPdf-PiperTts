@@ -1,0 +1,12 @@
+node_modules/
+/android/
+*.apk
+*.aab
+*.onnx
+*.tar.bz2
+.DS_Store
+.idea/
+.vscode/
+plugins/native-tts/android/src/main/java/com/k2fsa/
+plugins/native-tts/android/src/main/jniLibs/*
+!plugins/native-tts/android/src/main/jniLibs/.gitkeep

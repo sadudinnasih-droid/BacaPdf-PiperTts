@@ -1,0 +1,20 @@
+{
+  "name": "bacapdf-app",
+  "version": "1.1.0",
+  "private": true,
+  "description": "BacaPDF & Terjemah - pembaca PDF/EPUB dengan TTS Piper offline (Capacitor Android)",
+  "scripts": {
+    "fetch:sherpa": "bash scripts/fetch-sherpa.sh",
+    "add:android": "cap add android",
+    "sync": "cap sync android",
+    "open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "capacitor-native-tts": "file:./plugins/native-tts"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
